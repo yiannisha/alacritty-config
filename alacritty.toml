@@ -1,0 +1,12 @@
+general.import = [
+"~/.config/alacritty/neon-redline.toml",
+]
+
+[font]
+normal = { family = "0xProto Nerd Font", style = "Regular" }
+
+[window]
+opacity=0.75
+title="bruh"
+option_as_alt="Both"
+
