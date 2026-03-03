@@ -8,5 +8,15 @@ normal = { family = "0xProto Nerd Font", style = "Regular" }
 [window]
 opacity=0.75
 title="bruh"
-option_as_alt="Both"
+option_as_alt = "Both"
 
+[keyboard]
+bindings = [
+  # Option + arrows = word movement
+  { key = "Left",  mods = "Alt",     chars = "\u001Bb" },
+  { key = "Right", mods = "Alt",     chars = "\u001Bf" },
+
+  # Command + arrows = line start / line end
+  { key = "Left",  mods = "Command", chars = "\u0001" }, # Ctrl-A
+  { key = "Right", mods = "Command", chars = "\u0005" }, # Ctrl-E
+]
